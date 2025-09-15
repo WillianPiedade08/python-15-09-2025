@@ -1,0 +1,196 @@
+ 1 - Faça um Programa que peça dois números e imprima o maior deles.
+#include <stdio.h>
+
+int main()
+{
+    int numero1, numero2, maior;
+    printf("Digite o primeiro número:");
+    scanf("%d", &numero1);
+    
+    printf("Digite o segundo número:");
+    scanf("%d", &numero2);
+    
+    if(numero1 > numero2){
+        printf("o numero maior é:");
+        printf("%d", numero1);
+    }else{
+        printf("o numero maior é:");
+        printf("%d", numero2);   
+    }
+    return 0;
+}
+
+2 - Faça um Programa que peça um valor e mostre na tela se o valor é positivo ou negativo.
+#include <stdio.h>
+
+int main()
+{
+    float valor;
+    printf("Digite o valor:");
+    scanf("%f", &valor);
+    
+    if(valor >= 0){
+        printf("O valor é positivo:");
+    }else{
+        printf("O valor é negativo:");
+    }
+    return 0;
+}
+
+3 -   Faça um Programa que verifique se uma letra digitada é "F" ou "M". Conforme a letra escrever: F - Feminino, M - Masculino, Sexo Inválido.
+#include <stdio.h>
+
+int main() {
+    char sexo;
+
+    printf("Digite o sexo (M para masculino, F para feminino): ");
+    scanf(" %c", &sexo); 
+
+    if (sexo == 'M' || sexo == 'm') {
+        printf("M - Masculino\n");
+    } else if (sexo == 'F' || sexo == 'f') {
+        printf("F - Feminino\n");
+    } else {
+        printf("Sexo inválido\n");
+    }
+
+    return 0;
+}
+
+4 -  Faça um Programa que verifique se uma letra digitada é vogal ou consoante.
+
+#include <stdio.h>
+
+int main() {
+    char letra;
+
+    printf("Digite uma letra: ");3 -   Faça um Programa que verifique se uma letra digitada é "F" ou "M". Conforme a letra escrever: F - Feminino, M - Masculino, Sexo Inválido.
+#include <stdio.h>
+
+int main() {
+    char sexo;
+
+    printf("Digite o sexo (M para masculino, F para feminino): ");
+    scanf(" %c", &sexo); 
+
+    if (sexo == 'M' || sexo == 'm') {
+        printf("M - Masculino\n");
+    } else if (sexo == 'F' || sexo == 'f') {
+        printf("F - Feminino\n");
+    } else {
+        printf("Sexo inválido\n");
+    }
+
+    return 0;
+}
+
+
+    scanf(" %c", &letra); 
+
+    if (letra == 'a' || letra == 'e' || letra == 'i' || letra == 'o' || letra == 'u' ||
+        letra == 'A' || letra == 'E' || letra == 'I' || letra == 'O' || letra == 'U') {
+        printf("É vogal\n");
+    } else {
+        printf("É consoante\n");
+    }
+
+    return 0;
+}
+
+5 -  Faça um Programa que leia três números e mostre o maior deles.
+#include <stdio.h>
+
+int main() {
+    int numero1, numero2, numero3, maior;
+
+    printf("Digite o primeiro número: ");
+    scanf("%d", &numero1);
+
+    printf("Digite o segun4 -  Faça um Programa que verifique se uma letra digitada é vogal ou consoante.
+#include <stdio.h>
+
+int main() {
+    char letra;
+
+    printf("Digite uma letra: ");3 -   Faça um Programa que verifique se uma letra digitada é "F" ou "M". Conforme a letra escrever: F - Feminino, M - Masculino, Sexo Inválido.
+#include <stdio.h>
+
+int main() {
+    char sexo;
+
+    printf("Digite o sexo (M para masculino, F para feminino): ");
+    scanf(" %c", &sexo); 
+
+    if (sexo == 'M' || sexo == 'm') {
+        printf("M - Masculino\n");
+    } else if (sexo == 'F' || sexo == 'f') {
+        printf("F - Feminino\n");
+    } else {
+        printf("Sexo inválido\n");
+    }
+
+    return 0;
+}
+
+
+    scanf(" %c", &letra); 
+
+    if (letra == 'a' || letra == 'e' || letra == 'i' || letra == 'o' || letra == 'u' ||
+        letra == 'A' || letra == 'E' || letra == 'I' || letra == 'O' || letra == 'U') {
+        printf("É vogal\n");
+    } else {
+        printf("É consoante\n");
+    }
+
+    return 0;
+}
+
+do número: ");
+    scanf("%d", &numero2);
+
+    printf("Digite o terceiro número: ");
+    scanf("%d", &numero3);
+
+    if (numero1 > numero2 && numero1 > numero3) {
+        printf("O maior número é: %d\n", numero1);
+    } else if (numero2 > numero1 && numero2 > numero3) {
+        printf("O maior número é: %d\n", numero2);
+    } else {
+        printf("O maior número é: %d\n", numero3);
+    }
+
+    return 0;
+}
+
+7 -  Faça um Programa que leia um número e exiba o dia correspondente da semana. (1-Domingo, 2- Segunda, etc.), se digitar outro valor deve aparecer valor inválido.
+
+#include<stdio.h>
+int main(){
+    int dia;
+    printf("Digite o número de1 a 7:");
+    scanf("%d",&dia);
+    switch(dia){
+    case 1:
+    printf("Domingo");
+    break;
+    case 2:
+    printf("segunda");
+    break;
+    case 3:
+    printf("terça");
+    break;
+    case 4:
+    printf("quarta");
+    break;
+    case 5:
+    printf("quinta");
+    break;
+    case 6:
+    printf("sexta");
+    break;
+    case 7:
+    printf("sabado");
+    break;
+    }
+    return 0;
+}
